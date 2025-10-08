@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1696832400000,
+    "fullName": "John Doe",
+    "currentPosition": "Full Stack Developer",
+    "currentLength": 3,
+    "currentTechnologies": "React, Node.js, MongoDB",
+    "workHistory": [
+      {
+        "name": "Tech Corp",
+        "position": "Senior Developer"
+      }
+    ],
+    "image_url": "http://localhost:5000/uploads/1696832400123.jpg",
+    "createdAt": "2025-10-08T10:30:00.000Z"
+  },
+  {
+    "id": 1759920822852,
+    "fullName": "rohan ghorpade",
+    "currentPosition": "full stack",
+    "currentLength": "1",
+    "currentTechnologies": "html ",
+    "workHistory": [
+      {
+        "name": "rohan.co",
+        "position": "ceo"
+      }
+    ],
+    "image_url": "http://localhost:5000/uploads/1759920822838.jpg",
+    "createdAt": "2025-10-08T10:53:42.852Z"
+  },
+  {
+    "id": 1759921001207,
+    "fullName": "rohan ghorpade",
+    "currentPosition": "full stack",
+    "currentLength": "1",
+    "currentTechnologies": "html ",
+    "workHistory": [
+      {
+        "name": "rohan.co",
+        "position": "ceo"
+      }
+    ],
+    "image_url": "http://localhost:5000/uploads/1759921001189.jpg",
+    "createdAt": "2025-10-08T10:56:41.207Z"
+  },
+  {
+    "id": 1759923266935,
+    "fullName": "jfherfhef",
+    "currentPosition": "full stack",
+    "currentLength": "1",
+    "currentTechnologies": "html ",
+    "workHistory": [
+      {
+        "name": "fjekfne",
+        "position": "ceo"
+      }
+    ],
+    "image_url": "http://localhost:5000/uploads/1759923266922.jpg",
+    "createdAt": "2025-10-08T11:34:26.935Z"
+  },
+  {
+    "id": 1759924130772,
+    "fullName": "f",
+    "currentPosition": "full stack",
+    "currentLength": "1",
+    "currentTechnologies": "html ",
+    "workHistory": [
+      {
+        "name": "Rohan ghorpade",
+        "position": "ceo"
+      }
+    ],
+    "image_url": "http://localhost:5000/uploads/1759924130758.jpg",
+    "createdAt": "2025-10-08T11:48:50.772Z"
+  }
+]
