@@ -11,11 +11,25 @@ const PORT = process.env.PORT || 5000;
 
 // Middleware
 app.use(express.json());
+ 
+// USE THE CODE
+app.use(cors({
+    origin: '*', // Allow all for now (update with Netlify URL later)
+    credentials: true
+}));
+
+
+
+
+
+
 app.use(cors({
     origin: '*',
     credentials: true
 }));
 app.use('/uploads', express.static('uploads'));
+
+
 
 // Create necessary folders
 if (!fs.existsSync('uploads')) {
@@ -96,8 +110,9 @@ app.post('/resume/create', upload.single('headshotImage'), (req, res) => {
             currentLength,
             currentTechnologies,
             workHistory: workArray,
-            image_url: `http://localhost:${PORT}/uploads/${req.file.filename}`,
-            createdAt: new Date().toISOString()
+            image_url: `https://${req.get('host')}/uploads/${req.file.filename}`,
+            createdAt: new Date().toISOString(),
+            
         };
 
         // Add to array
@@ -151,8 +166,8 @@ app.get('/resume/:id', (req, res) => {
 
 // Start server
 app.listen(PORT, () => {
+    console.log('═══════════════════════════════════════');
     console.log(`✅ Server running on port ${PORT}`);
-    console.log(`📁 Using JSON file storage (no database required)`);
     console.log(`🌐 API available at http://localhost:${PORT}`);
-    console.log(`📝 Visit http://localhost:${PORT}/ to see available endpoints`);
+    console.log('═══════════════════════════════════════');
 });
